@@ -1,0 +1,188 @@
+{
+  "id": "soya-salad-creamy-paneer-dressing",
+  "title": "Soya Salad with Creamy Paneer Dressing",
+  "source": {
+    "url": "https://www.youtube.com/shorts/iaKMwoO2EcE",
+    "platform": "youtube",
+    "creator": "Fit With Kaushal",
+    "creator_url": null,
+    "ref": "batches/instinct-B006.txt#9"
+  },
+  "status": "complete",
+  "meal_types": {
+    "values": [
+      "lunch",
+      "dinner"
+    ],
+    "stated_by_user": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  "main_proteins": [
+    "soya",
+    "paneer"
+  ],
+  "supporting_proteins": [],
+  "tags": [
+    "salad_bowl"
+  ],
+  "dish_group": null,
+  "variant_label": null,
+  "per_portion": {
+    "protein_g": null,
+    "kcal": null,
+    "carbs_g": null,
+    "fat_g": null,
+    "fibre_g": null,
+    "is_estimate": false
+  },
+  "stated_macros": {
+    "basis": "whole recipe (serves 2)",
+    "protein_g": 42,
+    "kcal": 440,
+    "carbs_g": 26,
+    "fat_g": 18
+  },
+  "protein_working": [],
+  "servings": null,
+  "ingredients": [
+    {
+      "item": "onion (chopped)",
+      "section": "salad",
+      "ingredient_id": "onion",
+      "qty": 50,
+      "unit": "g",
+      "type": "produce",
+      "as_written": "50g onion (chopped)"
+    },
+    {
+      "item": "carrot (chopped)",
+      "section": "salad",
+      "ingredient_id": "carrot",
+      "qty": 50,
+      "unit": "g",
+      "type": "produce",
+      "as_written": "50g carrot (chopped)"
+    },
+    {
+      "item": "cucumber (chopped)",
+      "section": "salad",
+      "ingredient_id": "cucumber",
+      "qty": 100,
+      "unit": "g",
+      "type": "produce",
+      "as_written": "100g cucumber (chopped)"
+    },
+    {
+      "item": "tomato (chopped)",
+      "section": "salad",
+      "ingredient_id": "tomato",
+      "qty": 100,
+      "unit": "g",
+      "type": "produce",
+      "as_written": "100g tomato (chopped)"
+    },
+    {
+      "item": "soya chunks (dry weight)",
+      "section": "salad",
+      "ingredient_id": "soya_chunks",
+      "qty": 50,
+      "unit": "g",
+      "type": "protein",
+      "as_written": "50g soya chunks (dry weight, boiled & roasted)"
+    },
+    {
+      "item": "fresh coriander leaves",
+      "section": "salad",
+      "ingredient_id": "coriander_leaves",
+      "qty": null,
+      "unit": null,
+      "type": "produce",
+      "as_written": "Fresh coriander leaves"
+    },
+    {
+      "item": "low-fat paneer",
+      "section": "dressing",
+      "ingredient_id": "paneer_low_fat",
+      "qty": 80,
+      "unit": "g",
+      "type": "protein",
+      "as_written": "80g low fat paneer"
+    },
+    {
+      "item": "curd",
+      "section": "dressing",
+      "ingredient_id": "curd",
+      "qty": 100,
+      "unit": "g",
+      "type": "dairy",
+      "as_written": "100g curd"
+    },
+    {
+      "item": "cashews (soaked)",
+      "section": "dressing",
+      "ingredient_id": "cashews",
+      "qty": 10,
+      "unit": "g",
+      "type": "pantry",
+      "as_written": "10g cashews (soaked)"
+    },
+    {
+      "item": "dry red chillies (soaked)",
+      "section": "dressing",
+      "ingredient_id": "dried_red_chilli",
+      "qty": 2,
+      "unit": "piece",
+      "type": "spice",
+      "as_written": "2 dry red chillies (soaked)"
+    },
+    {
+      "item": "lemon juice",
+      "section": "dressing",
+      "ingredient_id": "lemon",
+      "qty": 1,
+      "unit": "tbsp",
+      "type": "produce",
+      "as_written": "1 tbsp lemon juice"
+    },
+    {
+      "item": "salt",
+      "section": "dressing",
+      "ingredient_id": "salt",
+      "qty": null,
+      "unit": "to_taste",
+      "type": "spice",
+      "as_written": "Salt & black pepper as per taste"
+    },
+    {
+      "item": "black pepper",
+      "section": "dressing",
+      "ingredient_id": "black_pepper",
+      "qty": null,
+      "unit": "to_taste",
+      "type": "spice",
+      "as_written": "Salt & black pepper as per taste"
+    }
+  ],
+  "steps": [
+    "Boil the soya chunks, squeeze out the excess water and roast until slightly crispy.",
+    "In a bowl, add onion, carrot, cucumber, tomato, roasted soya chunks and coriander leaves.",
+    "For the dressing, add paneer, curd, soaked cashews, soaked red chillies, lemon juice, salt and black pepper into a blender jar.",
+    "Blend everything until smooth and creamy.",
+    "Pour the dressing over the salad and mix well.",
+    "Serve fresh and enjoy."
+  ],
+  "assumptions": [
+    "The creator's numbers are for the whole recipe, which serves 2.",
+    "The video title says 40 g protein; the caption's macros say 42 g."
+  ],
+  "missing": [],
+  "added_at": "2026-12-13",
+  "flags": [
+    {
+      "code": "macros_basis_unclear",
+      "note": "The creator's numbers are \"whole recipe (serves 2)\", and the caption doesn't say how many portions that is."
+    }
+  ]
+}

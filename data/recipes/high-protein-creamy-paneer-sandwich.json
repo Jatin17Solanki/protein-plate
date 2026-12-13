@@ -1,0 +1,190 @@
+{
+  "id": "high-protein-creamy-paneer-sandwich",
+  "title": "High-Protein Creamy Paneer Sandwich",
+  "source": {
+    "url": "https://www.youtube.com/shorts/5lOK7095uLU",
+    "platform": "youtube",
+    "creator": "Ralston D'Souza",
+    "creator_url": null,
+    "ref": "batches/instinct-B006.txt#12"
+  },
+  "status": "complete",
+  "meal_types": {
+    "values": [
+      "snack",
+      "lunch"
+    ],
+    "stated_by_user": [
+      "snack",
+      "lunch"
+    ]
+  },
+  "main_proteins": [
+    "paneer"
+  ],
+  "supporting_proteins": [
+    "bread_whole_wheat",
+    "greek_yogurt"
+  ],
+  "tags": [
+    "sandwich_toast",
+    "quick"
+  ],
+  "dish_group": null,
+  "variant_label": null,
+  "per_portion": {
+    "protein_g": 16,
+    "kcal": 260,
+    "carbs_g": 34,
+    "fat_g": 8,
+    "fibre_g": null,
+    "is_estimate": false
+  },
+  "stated_macros": {
+    "basis": "per sandwich (makes 2)",
+    "protein_g": 16,
+    "kcal": 260,
+    "carbs_g": 34,
+    "fat_g": 8
+  },
+  "protein_working": [],
+  "servings": 2,
+  "ingredients": [
+    {
+      "item": "low-fat paneer",
+      "section": "paneer sauce",
+      "ingredient_id": "paneer_low_fat",
+      "qty": 100,
+      "unit": "g",
+      "type": "protein",
+      "as_written": "100g low-fat paneer"
+    },
+    {
+      "item": "garlic",
+      "section": "paneer sauce",
+      "ingredient_id": "garlic",
+      "qty": 2,
+      "unit": "clove",
+      "type": "produce",
+      "as_written": "2 cloves garlic"
+    },
+    {
+      "item": "Greek yogurt",
+      "section": "paneer sauce",
+      "ingredient_id": "greek_yogurt",
+      "qty": 3,
+      "unit": "tbsp",
+      "type": "dairy",
+      "as_written": "3 tbsp Greek yogurt"
+    },
+    {
+      "item": "chilli flakes",
+      "section": "paneer sauce",
+      "ingredient_id": "chilli_flakes",
+      "qty": 1,
+      "unit": "tsp",
+      "type": "spice",
+      "as_written": "1 tsp chilli flakes"
+    },
+    {
+      "item": "dried red chillies",
+      "section": "paneer sauce",
+      "ingredient_id": "dried_red_chilli",
+      "qty": 2,
+      "unit": "piece",
+      "type": "spice",
+      "as_written": "2 dried red chillies"
+    },
+    {
+      "item": "lemon juice",
+      "section": "paneer sauce",
+      "ingredient_id": "lemon",
+      "qty": 10,
+      "unit": "ml",
+      "type": "produce",
+      "as_written": "10ml lemon juice (juice of half a lime)"
+    },
+    {
+      "item": "salt",
+      "section": "paneer sauce",
+      "ingredient_id": "salt",
+      "qty": 1,
+      "unit": "tsp",
+      "type": "spice",
+      "as_written": "1 tsp salt"
+    },
+    {
+      "item": "chopped onions",
+      "section": "filling",
+      "ingredient_id": "onion",
+      "qty": 1,
+      "unit": "tbsp",
+      "type": "produce",
+      "as_written": "1 tbsp chopped onions"
+    },
+    {
+      "item": "grated carrots",
+      "section": "filling",
+      "ingredient_id": "carrot",
+      "qty": 1,
+      "unit": "tbsp",
+      "type": "produce",
+      "as_written": "1 tbsp grated carrots"
+    },
+    {
+      "item": "grated cucumber",
+      "section": "filling",
+      "ingredient_id": "cucumber",
+      "qty": 1,
+      "unit": "tbsp",
+      "type": "produce",
+      "as_written": "1 tbsp grated cucumber"
+    },
+    {
+      "item": "chopped coriander leaves",
+      "section": "filling",
+      "ingredient_id": "coriander_leaves",
+      "qty": 1,
+      "unit": "tbsp",
+      "type": "produce",
+      "as_written": "1 tbsp chopped coriander leaves"
+    },
+    {
+      "item": "multigrain bread",
+      "ingredient_id": "bread_whole_wheat",
+      "qty": 2,
+      "unit": "slice",
+      "type": "grain",
+      "as_written": "2 slices of multigrain bread"
+    },
+    {
+      "item": "butter",
+      "ingredient_id": "butter",
+      "qty": 1,
+      "unit": "tsp",
+      "type": "dairy",
+      "as_written": "1 tsp butter"
+    }
+  ],
+  "steps": [
+    "To a blender add 100g low-fat paneer, 2 cloves garlic, 3 tbsp Greek yogurt, 1 tsp chilli flakes, 2 dried red chillies, 10ml lemon juice (juice of half a lime), 1 tsp salt.",
+    "Blend until smooth and creamy, then set it aside.",
+    "Now to a bowl add: 1 tbsp chopped onions, 1 tbsp grated carrots, 1 tbsp grated cucumber, 1 tbsp chopped coriander leaves.",
+    "Pour in the paneer sauce and mix everything together. Your creamy paneer filling is ready!",
+    "Now take 2 slices of multigrain bread.",
+    "Spread half the filling onto the bread and close the sandwich.",
+    "Toast it with 1 tsp butter until golden and crispy on both sides."
+  ],
+  "assumptions": [
+    "Recipe by @foodiesroof, made on Ralston D'Souza's channel; the recipe comes from his pinned comment.",
+    "Quick is our estimate."
+  ],
+  "missing": [],
+  "added_at": "2026-12-13",
+  "flags": [
+    {
+      "code": "other",
+      "note": "Likely duplicate of creamy-paneer-sandwich: same recipe by @foodiesroof (same ingredients, amounts and macros), reposted on another channel. Keep one, or keep both as the same dish?"
+    }
+  ]
+}

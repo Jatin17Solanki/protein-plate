@@ -1,0 +1,156 @@
+{
+  "id": "garlic-cheese-paratha",
+  "title": "Garlic Cheese Paratha",
+  "source": {
+    "url": "https://www.instagram.com/reel/DgSO6WwB6W_/",
+    "platform": "instagram",
+    "creator": "mrud.creates",
+    "creator_url": "https://www.instagram.com/mrud.creates/",
+    "ref": "batches/instinct-B006.txt#3"
+  },
+  "status": "complete",
+  "meal_types": {
+    "values": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "stated_by_user": [
+      "breakfast"
+    ]
+  },
+  "main_proteins": [
+    "tofu"
+  ],
+  "supporting_proteins": [
+    "cheese",
+    "wheat_flour",
+    "tofu_firm"
+  ],
+  "tags": [
+    "paratha",
+    "air_fryer_optional",
+    "classic"
+  ],
+  "dish_group": null,
+  "variant_label": null,
+  "per_portion": {
+    "protein_g": 38,
+    "kcal": 648,
+    "carbs_g": null,
+    "fat_g": null,
+    "fibre_g": null,
+    "is_estimate": false
+  },
+  "stated_macros": {
+    "basis": "per serving (1 serving = 2 giant parathas)",
+    "protein_g": 38,
+    "kcal": 648,
+    "carbs_g": null,
+    "fat_g": null
+  },
+  "protein_working": [],
+  "servings": 1,
+  "ingredients": [
+    {
+      "item": "tofu",
+      "section": "tofu dough",
+      "ingredient_id": "tofu_firm",
+      "qty": 80,
+      "unit": "g",
+      "type": "protein",
+      "as_written": "80g tofu / ~⅓ cup"
+    },
+    {
+      "item": "whole wheat flour",
+      "section": "tofu dough",
+      "ingredient_id": "wheat_flour",
+      "qty": 74,
+      "unit": "g",
+      "type": "grain",
+      "as_written": "74g whole wheat flour / ~½ cup + 1 tbsp"
+    },
+    {
+      "item": "roasted garlic cloves",
+      "section": "tofu dough",
+      "ingredient_id": "garlic",
+      "qty": 2,
+      "unit": "clove",
+      "grams": 15,
+      "type": "produce",
+      "as_written": "2-4 roasted garlic cloves / ~15g( air fry at 170c for 5 mins/ roast it on pan)"
+    },
+    {
+      "item": "water",
+      "section": "tofu dough",
+      "ingredient_id": "water",
+      "qty": null,
+      "unit": null,
+      "type": "pantry",
+      "as_written": "Water, as required"
+    },
+    {
+      "item": "salt",
+      "section": "tofu dough",
+      "ingredient_id": "salt",
+      "qty": null,
+      "unit": "to_taste",
+      "type": "spice",
+      "as_written": "Salt, to taste"
+    },
+    {
+      "item": "grated cheese",
+      "section": "topping",
+      "ingredient_id": "cheese",
+      "qty": 70,
+      "unit": "g",
+      "type": "dairy",
+      "as_written": "70g cheese / ~¾ cup grated (35g per paratha)"
+    },
+    {
+      "item": "butter",
+      "section": "garlic butter",
+      "ingredient_id": "butter",
+      "qty": 5,
+      "unit": "g",
+      "type": "dairy",
+      "as_written": "5g butter / 1 tsp"
+    },
+    {
+      "item": "garlic cloves (roasted), minced",
+      "section": "garlic butter",
+      "ingredient_id": "garlic",
+      "qty": 2,
+      "unit": "clove",
+      "grams": 5,
+      "type": "produce",
+      "as_written": "2–3 garlic cloves / ~5g, minced ( use the roasted garlic)"
+    },
+    {
+      "item": "fresh coriander",
+      "section": "garlic butter",
+      "ingredient_id": "coriander_leaves",
+      "qty": 1,
+      "unit": "tbsp",
+      "type": "produce",
+      "as_written": "Fresh coriander / 1 tbsp"
+    }
+  ],
+  "steps": [
+    "Air fry at 170c for 5 mins/ roast it on pan.",
+    "Blend the tofu, garlic, salt and water until completely smooth. Add to the whole wheat flour and knead into a soft dough. Rest for 10–15 minutes.",
+    "Divide into 2 equal portions and roll into thick parathas.",
+    "Cook each paratha on a heated pan on both sides until cooked through and lightly golden.",
+    "Spread 35g grated cheese over each paratha. Cover with a lid and cook on low heat until the cheese melts completely.",
+    "Melt the butter, add garlic and coriander. Mix and brush over both parathas."
+  ],
+  "assumptions": [
+    "The first step roasts the garlic for the dough.",
+    "The caption numbers its parts 1, 2, 4, 3 (cheese before garlic butter); the steps keep the caption order.",
+    "Lunch and dinner are our guess (the note says main or breakfast).",
+    "Classic: an everyday paratha made high-protein with tofu in the dough."
+  ],
+  "missing": [],
+  "added_at": "2026-12-13",
+  "flags": []
+}

@@ -1,0 +1,172 @@
+{
+  "id": "peri-peri-paneer-veggie-sandwich",
+  "title": "Peri-Peri Paneer Veggie Sandwich",
+  "source": {
+    "url": "https://www.youtube.com/shorts/tQ5QztHd2yM",
+    "platform": "youtube",
+    "creator": "feastlyfit",
+    "creator_url": "https://www.instagram.com/feastlyfit/",
+    "ref": "batches/instinct-B006.txt#14"
+  },
+  "status": "complete",
+  "meal_types": {
+    "values": [
+      "snack",
+      "lunch"
+    ],
+    "stated_by_user": [
+      "snack",
+      "lunch"
+    ]
+  },
+  "main_proteins": [
+    "paneer"
+  ],
+  "supporting_proteins": [
+    "bread_protein"
+  ],
+  "tags": [
+    "sandwich_toast",
+    "global",
+    "quick"
+  ],
+  "dish_group": null,
+  "variant_label": null,
+  "per_portion": {
+    "protein_g": null,
+    "kcal": null,
+    "carbs_g": null,
+    "fat_g": null,
+    "fibre_g": null,
+    "is_estimate": false
+  },
+  "stated_macros": null,
+  "protein_working": [],
+  "servings": null,
+  "ingredients": [
+    {
+      "item": "high-protein bread",
+      "ingredient_id": "bread_protein",
+      "qty": 2,
+      "unit": "slice",
+      "type": "grain",
+      "as_written": "2 slices high-protein bread"
+    },
+    {
+      "item": "high-protein low-fat paneer, thinly sliced",
+      "ingredient_id": "paneer_low_fat",
+      "qty": 80,
+      "unit": "g",
+      "type": "protein",
+      "as_written": "80 g high-protein low-fat paneer, thinly sliced"
+    },
+    {
+      "item": "onion, thinly sliced",
+      "ingredient_id": "onion",
+      "qty": 0.5,
+      "unit": "piece",
+      "type": "produce",
+      "as_written": "½ onion, thinly sliced"
+    },
+    {
+      "item": "tomato, thinly sliced",
+      "ingredient_id": "tomato",
+      "qty": 1,
+      "unit": "piece",
+      "type": "produce",
+      "as_written": "1 small tomato, thinly sliced"
+    },
+    {
+      "item": "cucumber, thinly sliced",
+      "ingredient_id": "cucumber",
+      "qty": 0.5,
+      "unit": "piece",
+      "type": "produce",
+      "as_written": "½ cucumber, thinly sliced"
+    },
+    {
+      "item": "lettuce leaves",
+      "ingredient_id": "lettuce",
+      "qty": null,
+      "unit": null,
+      "type": "produce",
+      "as_written": "Lettuce leaves"
+    },
+    {
+      "item": "salt",
+      "ingredient_id": "salt",
+      "qty": null,
+      "unit": "to_taste",
+      "type": "spice",
+      "as_written": "Salt, to taste"
+    },
+    {
+      "item": "red chilli powder",
+      "ingredient_id": "red_chilli_powder",
+      "qty": null,
+      "unit": "to_taste",
+      "type": "spice",
+      "as_written": "Red chilli powder, to taste"
+    },
+    {
+      "item": "oil",
+      "ingredient_id": "oil",
+      "qty": null,
+      "unit": null,
+      "type": "pantry",
+      "as_written": "Minimal oil for cooking"
+    },
+    {
+      "item": "Greek yogurt or hung curd",
+      "section": "peri-peri sauce",
+      "ingredient_id": "greek_yogurt",
+      "qty": 2,
+      "unit": "tbsp",
+      "type": "dairy",
+      "as_written": "2 tbsp Greek yogurt or hung curd"
+    },
+    {
+      "item": "peri-peri seasoning",
+      "section": "peri-peri sauce",
+      "ingredient_id": "peri_peri",
+      "qty": 1,
+      "unit": "tbsp",
+      "type": "spice",
+      "as_written": "1 tbsp peri-peri seasoning"
+    },
+    {
+      "item": "salt",
+      "section": "peri-peri sauce",
+      "ingredient_id": "salt",
+      "qty": null,
+      "unit": "to_taste",
+      "type": "spice",
+      "as_written": "Salt, to taste"
+    }
+  ],
+  "steps": [
+    "Lightly brush a pan with oil.",
+    "Add the sliced onion, tomato, and paneer.",
+    "Sprinkle salt over everything and red chilli powder on the paneer.",
+    "Cook until the vegetables soften slightly and the paneer turns golden brown.",
+    "In a bowl, mix Greek yogurt, peri-peri seasoning, and salt to prepare the sauce.",
+    "Toast the bread slices.",
+    "On one slice, layer lettuce and the cooked tomatoes.",
+    "On the other slice, add cucumber, cooked onions, and paneer.",
+    "Drizzle the peri-peri sauce on top.",
+    "Close the sandwich, slice, and serve."
+  ],
+  "assumptions": [
+    "The recipe comes from the creator's pinned comment, which calls it Episode 7 of a series.",
+    "A top comment quotes the video's on-screen claim of 36 g protein in under 400 kcal; the written recipe gives no numbers.",
+    "Quick is our estimate."
+  ],
+  "missing": [],
+  "added_at": "2026-12-13",
+  "flags": [
+    {
+      "code": "no_macros",
+      "note": "The creator gives no macros."
+    }
+  ]
+}

@@ -96,3 +96,4 @@ Flag codes: `no_macros` · `macros_basis_unclear` · `missing_details` · `no_ma
 - 2026-11-14 · inbox batch B003 · 15 added, 11 flagged, 7 possible duplicates
 - 2026-11-19 · inbox batch B004 · 15 added, 10 flagged, 11 possible duplicates (likely real: high-protein-marry-me-tofu ↔ marry-me-tofu, soya-peas-cutlets ↔ soya-peas-kebabs-beet-dip)
 - 2026-11-28 · inbox batch B005 · 14 added, 13 flagged, 5 possible duplicates (peri-peri-paneer-popcorn already in the catalog, not re-added)
+- 2026-12-13 · inbox batch B006 · 15 added, 12 flagged, 26 possible duplicates (likely real: high-protein-creamy-paneer-sandwich ↔ creamy-paneer-sandwich, same @foodiesroof recipe reposted)

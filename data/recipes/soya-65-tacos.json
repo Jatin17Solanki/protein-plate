@@ -1,0 +1,289 @@
+{
+  "id": "soya-65-tacos",
+  "title": "Soya 65 Tacos",
+  "source": {
+    "url": "https://www.youtube.com/shorts/VkY4AJWyP68",
+    "platform": "youtube",
+    "creator": "feastlyfit",
+    "creator_url": "https://www.instagram.com/feastlyfit/",
+    "ref": "batches/instinct-B006.txt#4"
+  },
+  "status": "complete",
+  "meal_types": {
+    "values": [
+      "snack",
+      "lunch"
+    ],
+    "stated_by_user": [
+      "snack"
+    ]
+  },
+  "main_proteins": [
+    "soya"
+  ],
+  "supporting_proteins": [
+    "greek_yogurt"
+  ],
+  "tags": [
+    "wrap_roll_taco",
+    "global",
+    "air_fryer_optional"
+  ],
+  "dish_group": null,
+  "variant_label": null,
+  "per_portion": {
+    "protein_g": null,
+    "kcal": null,
+    "carbs_g": null,
+    "fat_g": null,
+    "fibre_g": null,
+    "is_estimate": false
+  },
+  "stated_macros": null,
+  "protein_working": [],
+  "servings": null,
+  "ingredients": [
+    {
+      "item": "dry soya chunks, boiled, drained and chopped",
+      "section": "marinade",
+      "ingredient_id": "soya_chunks",
+      "qty": 50,
+      "unit": "g",
+      "type": "protein",
+      "as_written": "50 g dry soya chunks, boiled, drained and chopped"
+    },
+    {
+      "item": "hung curd or Greek yogurt",
+      "section": "marinade",
+      "ingredient_id": "greek_yogurt",
+      "qty": 0.5,
+      "unit": "cup",
+      "type": "dairy",
+      "as_written": "½ cup hung curd or Greek yogurt"
+    },
+    {
+      "item": "cornflour",
+      "section": "marinade",
+      "ingredient_id": "corn_flour",
+      "qty": 1,
+      "unit": "tbsp",
+      "type": "grain",
+      "as_written": "1 tbsp cornflour, maida, whole wheat flour or oat flour"
+    },
+    {
+      "item": "degi mirch",
+      "section": "marinade",
+      "ingredient_id": "degi_mirch",
+      "qty": 1,
+      "unit": "tsp",
+      "type": "spice",
+      "as_written": "1 tsp Degi mirch"
+    },
+    {
+      "item": "Kashmiri red chilli powder",
+      "section": "marinade",
+      "ingredient_id": "kashmiri_chilli_powder",
+      "qty": 2,
+      "unit": "tsp",
+      "type": "spice",
+      "as_written": "2 tsp Kashmiri red chilli powder"
+    },
+    {
+      "item": "turmeric",
+      "section": "marinade",
+      "ingredient_id": "turmeric",
+      "qty": 1,
+      "unit": "tsp",
+      "type": "spice",
+      "as_written": "1 tsp turmeric"
+    },
+    {
+      "item": "garam masala",
+      "section": "marinade",
+      "ingredient_id": "garam_masala",
+      "qty": null,
+      "unit": null,
+      "type": "spice",
+      "as_written": "A little garam masala"
+    },
+    {
+      "item": "ginger-garlic paste",
+      "section": "marinade",
+      "ingredient_id": "ginger_garlic_paste",
+      "qty": 0.5,
+      "unit": "tbsp",
+      "type": "produce",
+      "as_written": "½ tbsp ginger-garlic paste"
+    },
+    {
+      "item": "salt",
+      "section": "marinade",
+      "ingredient_id": "salt",
+      "qty": null,
+      "unit": "to_taste",
+      "type": "spice",
+      "as_written": "Salt and black pepper to taste"
+    },
+    {
+      "item": "black pepper",
+      "section": "marinade",
+      "ingredient_id": "black_pepper",
+      "qty": null,
+      "unit": "to_taste",
+      "type": "spice",
+      "as_written": "Salt and black pepper to taste"
+    },
+    {
+      "item": "oil",
+      "section": "filling",
+      "ingredient_id": "oil",
+      "qty": null,
+      "unit": null,
+      "type": "pantry",
+      "as_written": "A little oil"
+    },
+    {
+      "item": "garlic cloves, minced",
+      "section": "filling",
+      "ingredient_id": "garlic",
+      "qty": 7,
+      "unit": "clove",
+      "type": "produce",
+      "as_written": "7–8 garlic cloves, minced"
+    },
+    {
+      "item": "grated ginger",
+      "section": "filling",
+      "ingredient_id": "ginger",
+      "qty": null,
+      "unit": null,
+      "type": "produce",
+      "as_written": "A little grated ginger"
+    },
+    {
+      "item": "green chillies, chopped",
+      "section": "filling",
+      "ingredient_id": "green_chilli",
+      "qty": 2,
+      "unit": "piece",
+      "type": "produce",
+      "as_written": "2–3 green chillies, chopped"
+    },
+    {
+      "item": "fresh curry leaves",
+      "section": "filling",
+      "ingredient_id": "curry_leaves",
+      "qty": null,
+      "unit": null,
+      "type": "spice",
+      "as_written": "A few fresh curry leaves"
+    },
+    {
+      "item": "tomato ketchup",
+      "section": "filling",
+      "ingredient_id": "ketchup",
+      "qty": 1,
+      "unit": "tbsp",
+      "type": "sauce",
+      "as_written": "1 tbsp tomato ketchup"
+    },
+    {
+      "item": "green chilli sauce",
+      "section": "filling",
+      "ingredient_id": "chilli_sauce",
+      "qty": 1,
+      "unit": "tbsp",
+      "type": "sauce",
+      "as_written": "1 tbsp green chilli sauce"
+    },
+    {
+      "item": "soy sauce",
+      "section": "filling",
+      "ingredient_id": "soy_sauce",
+      "qty": 1,
+      "unit": "tbsp",
+      "type": "sauce",
+      "as_written": "1 tbsp soy sauce"
+    },
+    {
+      "item": "water",
+      "section": "filling",
+      "ingredient_id": "water",
+      "qty": 0.5,
+      "unit": "cup",
+      "type": "pantry",
+      "as_written": "½ cup water"
+    },
+    {
+      "item": "onion, chopped",
+      "section": "filling",
+      "ingredient_id": "onion",
+      "qty": 1,
+      "unit": "piece",
+      "type": "produce",
+      "as_written": "1 onion, chopped"
+    },
+    {
+      "item": "fresh coriander",
+      "section": "filling",
+      "ingredient_id": "coriander_leaves",
+      "qty": null,
+      "unit": null,
+      "type": "produce",
+      "as_written": "Fresh coriander, to finish"
+    },
+    {
+      "item": "rotis or chapatis",
+      "section": "to assemble",
+      "ingredient_id": "roti",
+      "qty": null,
+      "unit": null,
+      "type": "grain",
+      "as_written": "Rotis or chapatis"
+    },
+    {
+      "item": "cheese",
+      "section": "to assemble",
+      "ingredient_id": "cheese",
+      "qty": null,
+      "unit": null,
+      "type": "dairy",
+      "as_written": "Cheese"
+    },
+    {
+      "item": "oil (for brushing)",
+      "section": "to assemble",
+      "ingredient_id": "oil",
+      "qty": null,
+      "unit": null,
+      "type": "pantry",
+      "as_written": "A little oil for brushing"
+    }
+  ],
+  "steps": [
+    "Mix the hung curd, cornflour, spices and ginger-garlic paste. Toss in the boiled, chopped soya chunks until evenly coated.",
+    "Heat a little oil in a pan and sauté the garlic, ginger, green chillies and curry leaves for 3–4 minutes. Add the marinated soya chunks and cook for 4–5 minutes.",
+    "Add the ketchup, green chilli sauce, soy sauce, water and chopped onion. Cook for 7–8 minutes, until the sauce thickens and coats the soya. Finish with fresh coriander.",
+    "Add cheese and the Soya 65 filling to one half of each roti, then fold it over. Brush the outside with a little oil and air-fry at 180°C for 18 minutes, or toast on a tawa with a little oil until crisp on both sides."
+  ],
+  "assumptions": [
+    "The recipe comes from the creator's pinned comment (the video caption is empty).",
+    "The creator allows maida, whole wheat flour or oat flour instead of the cornflour.",
+    "The creator pitches it as a use for leftover rotis.",
+    "Lunch is our guess (the note says snack or light meal)."
+  ],
+  "missing": [
+    "Number of rotis and amount of cheese"
+  ],
+  "added_at": "2026-12-13",
+  "flags": [
+    {
+      "code": "no_macros",
+      "note": "The creator gives no macros."
+    },
+    {
+      "code": "missing_details",
+      "note": "Number of rotis and amount of cheese"
+    }
+  ]
+}

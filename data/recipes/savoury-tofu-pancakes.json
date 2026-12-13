@@ -1,0 +1,53 @@
+{
+  "id": "savoury-tofu-pancakes",
+  "title": "Savoury Tofu Pancakes",
+  "source": {
+    "url": "https://www.youtube.com/shorts/h9xX9Ww038g",
+    "platform": "youtube",
+    "creator": "feastlyfit",
+    "creator_url": "https://www.instagram.com/feastlyfit/",
+    "ref": "batches/instinct-B006.txt#7"
+  },
+  "status": "incomplete",
+  "meal_types": {
+    "values": [
+      "breakfast",
+      "snack"
+    ],
+    "stated_by_user": [
+      "breakfast",
+      "snack"
+    ]
+  },
+  "main_proteins": [
+    "tofu"
+  ],
+  "supporting_proteins": [],
+  "tags": [
+    "chilla_pancake_omelette"
+  ],
+  "dish_group": null,
+  "variant_label": null,
+  "per_portion": {
+    "protein_g": null,
+    "kcal": null,
+    "carbs_g": null,
+    "fat_g": null,
+    "fibre_g": null,
+    "is_estimate": false
+  },
+  "stated_macros": null,
+  "protein_working": [],
+  "servings": null,
+  "ingredients": [],
+  "steps": [],
+  "assumptions": [
+    "From the video's voiceover: extra firm tofu blended with garlic, salt and water until smooth, then oat flour and veggies for the batter; spread on an oiled hot pan, flipped once the edges set and cooked until golden on both sides."
+  ],
+  "missing": [
+    "Written recipe and amounts (no caption or pinned-comment recipe; the video is the recipe)"
+  ],
+  "added_at": "2026-12-13",
+  "video_only": true,
+  "flags": []
+}
