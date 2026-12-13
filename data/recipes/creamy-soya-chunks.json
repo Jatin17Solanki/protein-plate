@@ -1,0 +1,204 @@
+{
+  "id": "creamy-soya-chunks",
+  "title": "Creamy Soya Chunks",
+  "source": {
+    "url": "https://www.youtube.com/shorts/fkWS24iGV58",
+    "platform": "youtube",
+    "creator": "Harsh Katkade Fitness",
+    "creator_url": null,
+    "ref": "batches/instinct-B006.txt#15"
+  },
+  "status": "complete",
+  "meal_types": {
+    "values": [
+      "lunch",
+      "dinner"
+    ],
+    "stated_by_user": [
+      "lunch"
+    ]
+  },
+  "main_proteins": [
+    "soya"
+  ],
+  "supporting_proteins": [
+    "paneer"
+  ],
+  "tags": [
+    "curry_sabzi",
+    "air_fryer_required"
+  ],
+  "dish_group": null,
+  "variant_label": null,
+  "per_portion": {
+    "protein_g": null,
+    "kcal": null,
+    "carbs_g": null,
+    "fat_g": null,
+    "fibre_g": null,
+    "is_estimate": false
+  },
+  "stated_macros": {
+    "basis": "whole recipe (servings not stated)",
+    "protein_g": 26,
+    "kcal": 310,
+    "carbs_g": 22,
+    "fat_g": 10
+  },
+  "protein_working": [],
+  "servings": null,
+  "ingredients": [
+    {
+      "item": "soya chunks",
+      "ingredient_id": "soya_chunks",
+      "qty": 100,
+      "unit": "g",
+      "type": "protein",
+      "as_written": "100 g soya chunks"
+    },
+    {
+      "item": "salt",
+      "ingredient_id": "salt",
+      "qty": null,
+      "unit": "to_taste",
+      "type": "spice",
+      "as_written": "Salt (to taste)"
+    },
+    {
+      "item": "coriander powder",
+      "ingredient_id": "coriander_powder",
+      "qty": null,
+      "unit": null,
+      "type": "spice",
+      "as_written": "Coriander powder"
+    },
+    {
+      "item": "Kashmiri red chilli powder",
+      "ingredient_id": "kashmiri_chilli_powder",
+      "qty": 2,
+      "unit": "tsp",
+      "type": "spice",
+      "as_written": "Kashmiri red chilli powder (2–3 tsp)"
+    },
+    {
+      "item": "oil",
+      "ingredient_id": "oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "type": "pantry",
+      "as_written": "1 tbsp oil (½ + ½)"
+    },
+    {
+      "item": "onion, chopped",
+      "ingredient_id": "onion",
+      "qty": 1,
+      "unit": "piece",
+      "type": "produce",
+      "as_written": "1 chopped onion"
+    },
+    {
+      "item": "garlic cloves",
+      "ingredient_id": "garlic",
+      "qty": 3,
+      "unit": "clove",
+      "type": "produce",
+      "as_written": "3–4 garlic cloves"
+    },
+    {
+      "item": "ginger (1 inch)",
+      "ingredient_id": "ginger",
+      "qty": 1,
+      "unit": null,
+      "type": "produce",
+      "as_written": "1 inch ginger"
+    },
+    {
+      "item": "green chillies",
+      "ingredient_id": "green_chilli",
+      "qty": 2,
+      "unit": "piece",
+      "type": "produce",
+      "as_written": "2–3 green chillies"
+    },
+    {
+      "item": "curry leaves",
+      "ingredient_id": "curry_leaves",
+      "qty": null,
+      "unit": null,
+      "type": "spice",
+      "as_written": "Curry leaves"
+    },
+    {
+      "item": "paneer",
+      "ingredient_id": "paneer",
+      "qty": 50,
+      "unit": "g",
+      "type": "protein",
+      "as_written": "50 g paneer"
+    },
+    {
+      "item": "soaked cashews",
+      "ingredient_id": "cashews",
+      "qty": null,
+      "unit": null,
+      "type": "pantry",
+      "as_written": "Soaked cashews"
+    },
+    {
+      "item": "water",
+      "ingredient_id": "water",
+      "qty": 200,
+      "unit": "ml",
+      "type": "pantry",
+      "as_written": "200 ml water (+ extra as needed)"
+    },
+    {
+      "item": "black pepper",
+      "ingredient_id": "black_pepper",
+      "qty": null,
+      "unit": null,
+      "type": "spice",
+      "as_written": "Black pepper"
+    },
+    {
+      "item": "chopped coriander",
+      "ingredient_id": "coriander_leaves",
+      "qty": 0.5,
+      "unit": "cup",
+      "type": "produce",
+      "as_written": "½ cup chopped coriander"
+    }
+  ],
+  "steps": [
+    "Boil water with salt, add soya chunks and cook for 6–7 minutes.",
+    "Squeeze out excess water (do not dry completely).",
+    "Add coriander powder & Kashmiri red chilli powder, mix well.",
+    "Heat ½ tbsp oil, add soya chunks and air-fry for 15 minutes.",
+    "In a pan, heat remaining ½ tbsp oil. Add onion, garlic, ginger, green chillies & curry leaves. Cook for 6–7 minutes.",
+    "Blend paneer, soaked cashews & 200 ml water till smooth. Add ½ cup water, blend again and pour into the pan.",
+    "Add salt & black pepper. Mix well.",
+    "Add chopped coriander and cook for 4–5 minutes till creamy.",
+    "Adjust consistency as needed and serve hot."
+  ],
+  "assumptions": [
+    "Dinner is our guess (the note says lunch)."
+  ],
+  "missing": [
+    "Amount of soaked cashews"
+  ],
+  "added_at": "2026-12-13",
+  "flags": [
+    {
+      "code": "macros_basis_unclear",
+      "note": "The creator's numbers are \"whole recipe (servings not stated)\", and the caption doesn't say how many portions that is."
+    },
+    {
+      "code": "missing_details",
+      "note": "Amount of soaked cashews"
+    },
+    {
+      "code": "other",
+      "note": "The creator's pinned comment corrects the protein: the recipe gives 52 g, not the 26 g printed in the description (the stated macros keep the description's figures). Which should the page show?"
+    }
+  ]
+}

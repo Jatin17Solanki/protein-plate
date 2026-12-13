@@ -1,0 +1,195 @@
+{
+  "id": "spicy-peanut-noodle-soup",
+  "title": "Spicy Peanut Noodle Soup",
+  "source": {
+    "url": "https://www.youtube.com/shorts/dESyd4LrVrc",
+    "platform": "youtube",
+    "creator": "Fit.khurana",
+    "creator_url": null,
+    "ref": "batches/instinct-B006.txt#2"
+  },
+  "status": "complete",
+  "meal_types": {
+    "values": [
+      "dinner"
+    ],
+    "stated_by_user": [
+      "dinner"
+    ]
+  },
+  "main_proteins": [
+    "tofu"
+  ],
+  "supporting_proteins": [
+    "soy_milk"
+  ],
+  "tags": [
+    "pasta_noodles",
+    "global",
+    "quick",
+    "vegan"
+  ],
+  "dish_group": null,
+  "variant_label": null,
+  "per_portion": {
+    "protein_g": null,
+    "kcal": null,
+    "carbs_g": null,
+    "fat_g": null,
+    "fibre_g": null,
+    "is_estimate": false
+  },
+  "stated_macros": {
+    "basis": "whole recipe (servings not stated; one bowl implied)",
+    "protein_g": 30,
+    "kcal": 417,
+    "carbs_g": null,
+    "fat_g": null
+  },
+  "protein_working": [],
+  "servings": null,
+  "ingredients": [
+    {
+      "item": "chilli oil",
+      "ingredient_id": "chilli_oil",
+      "qty": 1,
+      "unit": "tsp",
+      "type": "sauce",
+      "as_written": "1 tsp chilli oil"
+    },
+    {
+      "item": "garlic",
+      "ingredient_id": "garlic",
+      "qty": 3,
+      "unit": "clove",
+      "type": "produce",
+      "as_written": "3–4 garlic cloves, chopped"
+    },
+    {
+      "item": "onion",
+      "ingredient_id": "onion",
+      "qty": 1,
+      "unit": "piece",
+      "type": "produce",
+      "as_written": "1 medium onion, finely chopped"
+    },
+    {
+      "item": "silken tofu",
+      "ingredient_id": "tofu_silken",
+      "qty": 220,
+      "unit": "g",
+      "type": "protein",
+      "as_written": "220g silken tofu"
+    },
+    {
+      "item": "unsweetened soy milk",
+      "ingredient_id": "soy_milk",
+      "qty": 150,
+      "unit": "ml",
+      "type": "pantry",
+      "as_written": "150ml unsweetened soy milk"
+    },
+    {
+      "item": "unsweetened peanut butter",
+      "ingredient_id": "peanut_butter",
+      "qty": 0.5,
+      "unit": "tbsp",
+      "type": "pantry",
+      "as_written": "½ tbsp unsweetened peanut butter"
+    },
+    {
+      "item": "salt",
+      "ingredient_id": "salt",
+      "qty": null,
+      "unit": "to_taste",
+      "type": "spice",
+      "as_written": "Salt, to taste"
+    },
+    {
+      "item": "zero-calorie sweetener",
+      "ingredient_id": "sweetener",
+      "qty": null,
+      "unit": "to_taste",
+      "type": "pantry",
+      "as_written": "Zero-calorie sweetener, to taste"
+    },
+    {
+      "item": "soy sauce",
+      "ingredient_id": "soy_sauce",
+      "qty": 1,
+      "unit": "tbsp",
+      "type": "sauce",
+      "as_written": "1 tbsp soy sauce"
+    },
+    {
+      "item": "red chilli powder",
+      "ingredient_id": "red_chilli_powder",
+      "qty": 1,
+      "unit": "tsp",
+      "type": "spice",
+      "as_written": "1 tsp red chilli powder"
+    },
+    {
+      "item": "water",
+      "ingredient_id": "water",
+      "qty": null,
+      "unit": null,
+      "type": "pantry",
+      "as_written": "Water, as needed"
+    },
+    {
+      "item": "shirataki noodles (pack)",
+      "ingredient_id": "shirataki",
+      "qty": 0.75,
+      "unit": null,
+      "type": "grain",
+      "as_written": "¾ pack shirataki noodles"
+    },
+    {
+      "item": "roasted crushed peanuts",
+      "ingredient_id": "peanuts",
+      "qty": 1,
+      "unit": "tsp",
+      "type": "pantry",
+      "optional": true,
+      "as_written": "1 tsp roasted crushed peanuts (optional)"
+    },
+    {
+      "item": "spring onions",
+      "ingredient_id": "spring_onion",
+      "qty": null,
+      "unit": null,
+      "type": "produce",
+      "as_written": "Chopped spring onions, for garnish"
+    },
+    {
+      "item": "lemon juice",
+      "ingredient_id": "lemon",
+      "qty": 0.5,
+      "unit": "piece",
+      "type": "produce",
+      "as_written": "Juice of ½ lemon"
+    }
+  ],
+  "steps": [
+    "Heat chilli oil in a pan. Add chopped garlic and finely chopped onion, then sauté until softened.",
+    "Blend silken tofu, soy milk and a little salt until completely smooth and creamy.",
+    "Add peanut butter to the sautéed garlic and onion. Mix well, then pour in the tofu mixture and cook for 2–3 minutes.",
+    "Add salt, zero-calorie sweetener, soy sauce and red chilli powder. Mix well and adjust the consistency with a little water.",
+    "Add shirataki noodles, mix until well coated and cook for another 3–4 minutes.",
+    "Transfer to a bowl. Top with optional roasted crushed peanuts, chopped spring onions and a squeeze of lemon juice. Enjoy!"
+  ],
+  "assumptions": [
+    "The recipe comes from the creator's pinned comment (the video caption is empty).",
+    "Creator also states 7–8 g fibre.",
+    "Quick: the creator says it takes under 20 minutes."
+  ],
+  "missing": [],
+  "added_at": "2026-12-13",
+  "flags": [
+    {
+      "code": "macros_basis_unclear",
+      "note": "The creator's numbers are \"whole recipe (servings not stated; one bowl implied)\", and the caption doesn't say how many portions that is."
+    }
+  ]
+}

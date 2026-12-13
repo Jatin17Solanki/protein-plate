@@ -1,0 +1,135 @@
+{
+  "id": "moong-dal-chips",
+  "title": "Moong Dal Chips",
+  "source": {
+    "url": "https://www.youtube.com/shorts/aPIGh2ACwqk",
+    "platform": "youtube",
+    "creator": "feastlyfit",
+    "creator_url": "https://www.instagram.com/feastlyfit/",
+    "ref": "batches/instinct-B006.txt#10"
+  },
+  "status": "complete",
+  "meal_types": {
+    "values": [
+      "snack"
+    ],
+    "stated_by_user": [
+      "snack"
+    ]
+  },
+  "main_proteins": [
+    "pulses"
+  ],
+  "supporting_proteins": [],
+  "tags": [
+    "air_fryer_required",
+    "vegan"
+  ],
+  "dish_group": null,
+  "variant_label": null,
+  "per_portion": {
+    "protein_g": null,
+    "kcal": null,
+    "carbs_g": null,
+    "fat_g": null,
+    "fibre_g": null,
+    "is_estimate": false
+  },
+  "stated_macros": null,
+  "protein_working": [],
+  "servings": null,
+  "ingredients": [
+    {
+      "item": "moong dal, soaked for 2 hours",
+      "ingredient_id": "moong_dal_yellow",
+      "qty": 150,
+      "unit": "g",
+      "type": "protein",
+      "as_written": "150 g moong dal, soaked for 2 hours"
+    },
+    {
+      "item": "garlic cloves",
+      "ingredient_id": "garlic",
+      "qty": 7,
+      "unit": "clove",
+      "type": "produce",
+      "as_written": "7-8 garlic cloves"
+    },
+    {
+      "item": "green chillies",
+      "ingredient_id": "green_chilli",
+      "qty": 3,
+      "unit": "piece",
+      "type": "produce",
+      "as_written": "3-4 green chillies"
+    },
+    {
+      "item": "salt",
+      "ingredient_id": "salt",
+      "qty": null,
+      "unit": "to_taste",
+      "type": "spice",
+      "as_written": "Salt to taste"
+    },
+    {
+      "item": "water",
+      "ingredient_id": "water",
+      "qty": 150,
+      "unit": "ml",
+      "type": "pantry",
+      "as_written": "150 ml water"
+    },
+    {
+      "item": "black sesame seeds",
+      "ingredient_id": "sesame_seeds",
+      "qty": 1,
+      "unit": "tbsp",
+      "type": "pantry",
+      "as_written": "1 tbsp black sesame seeds"
+    },
+    {
+      "item": "chilli flakes",
+      "ingredient_id": "chilli_flakes",
+      "qty": null,
+      "unit": "to_taste",
+      "type": "spice",
+      "as_written": "Chilli flakes, to taste"
+    },
+    {
+      "item": "baking soda",
+      "ingredient_id": "baking_soda",
+      "qty": 1,
+      "unit": "tsp",
+      "type": "pantry",
+      "as_written": "1 tsp baking soda"
+    },
+    {
+      "item": "oil (+ extra for brushing)",
+      "ingredient_id": "oil",
+      "qty": 1,
+      "unit": "tsp",
+      "type": "pantry",
+      "as_written": "1 tsp oil + extra for brushing"
+    }
+  ],
+  "steps": [
+    "Wash the soaked moong dal and blend with garlic, green chillies, salt and water until completely smooth.",
+    "Transfer to a bowl and mix in sesame seeds, chilli flakes, baking soda and oil.",
+    "Heat a pan and lightly grease it. Spread the batter into a slightly thick layer and cook on one side only.",
+    "Remove, cut into small pieces and arrange them in a single layer in the air fryer.",
+    "Air fry at 180°C for 25 minutes, working in batches and avoiding overcrowding.",
+    "Allow the chips to cool completely before storing in an airtight container.",
+    "Tip: The chips become crispier as they cool, so let them cool completely before judging the final texture."
+  ],
+  "assumptions": [
+    "The recipe comes from the creator's pinned comment (the video description is empty)."
+  ],
+  "missing": [],
+  "added_at": "2026-12-13",
+  "flags": [
+    {
+      "code": "no_macros",
+      "note": "The creator gives no macros."
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "nepali-aloo-chukauni",
+  "title": "Nepali Aloo Chukauni",
+  "source": {
+    "url": "https://www.youtube.com/shorts/9Q-PmHtE_vU",
+    "platform": "youtube",
+    "creator": "Ralston D'Souza",
+    "creator_url": null,
+    "ref": "batches/instinct-B006.txt#11"
+  },
+  "status": "complete",
+  "meal_types": {
+    "values": [
+      "snack"
+    ],
+    "stated_by_user": [
+      "snack"
+    ]
+  },
+  "main_proteins": [],
+  "supporting_proteins": [
+    "curd",
+    "potato"
+  ],
+  "tags": [
+    "quick"
+  ],
+  "dish_group": null,
+  "variant_label": null,
+  "per_portion": {
+    "protein_g": null,
+    "kcal": null,
+    "carbs_g": null,
+    "fat_g": null,
+    "fibre_g": null,
+    "is_estimate": false
+  },
+  "stated_macros": {
+    "basis": "entire dish (servings not stated)",
+    "protein_g": 15,
+    "kcal": 571,
+    "carbs_g": 81,
+    "fat_g": 22
+  },
+  "protein_working": [],
+  "servings": null,
+  "ingredients": [
+    {
+      "item": "yogurt (curd)",
+      "ingredient_id": "curd",
+      "qty": 240,
+      "unit": "g",
+      "type": "dairy",
+      "as_written": "240g yogurt"
+    },
+    {
+      "item": "boiled potatoes, cubed",
+      "ingredient_id": "potato",
+      "qty": 2,
+      "unit": "piece",
+      "grams": 300,
+      "type": "produce",
+      "as_written": "2 medium boiled potatoes, cubed (300g)"
+    },
+    {
+      "item": "onion, thinly sliced",
+      "ingredient_id": "onion",
+      "qty": 1,
+      "unit": "piece",
+      "type": "produce",
+      "as_written": "1 small onion, thinly sliced"
+    },
+    {
+      "item": "green chilli, chopped",
+      "ingredient_id": "green_chilli",
+      "qty": 1,
+      "unit": "piece",
+      "type": "produce",
+      "as_written": "1 chopped green chilli"
+    },
+    {
+      "item": "fresh coriander, finely chopped",
+      "ingredient_id": "coriander_leaves",
+      "qty": 2,
+      "unit": "tbsp",
+      "type": "produce",
+      "as_written": "2 tbsp finely chopped fresh coriander"
+    },
+    {
+      "item": "amchur (dry mango powder)",
+      "ingredient_id": "amchur",
+      "qty": 1,
+      "unit": "tsp",
+      "type": "spice",
+      "as_written": "1 tsp amchur (dry mango powder)"
+    },
+    {
+      "item": "red chilli powder",
+      "ingredient_id": "red_chilli_powder",
+      "qty": 1,
+      "unit": "tsp",
+      "type": "spice",
+      "as_written": "1 tsp red chilli powder"
+    },
+    {
+      "item": "sugar",
+      "ingredient_id": "sugar",
+      "qty": 0.5,
+      "unit": "tsp",
+      "type": "pantry",
+      "as_written": "½ tsp sugar"
+    },
+    {
+      "item": "salt",
+      "ingredient_id": "salt",
+      "qty": 0.5,
+      "unit": "tsp",
+      "type": "spice",
+      "as_written": "½ tsp salt"
+    },
+    {
+      "item": "mustard oil",
+      "section": "tadka",
+      "ingredient_id": "mustard_oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "type": "pantry",
+      "as_written": "1 tbsp mustard oil"
+    },
+    {
+      "item": "turmeric powder",
+      "section": "tadka",
+      "ingredient_id": "turmeric",
+      "qty": 0.5,
+      "unit": "tsp",
+      "type": "spice",
+      "as_written": "½ tsp turmeric powder"
+    },
+    {
+      "item": "kasuri methi (dried fenugreek leaves)",
+      "section": "tadka",
+      "ingredient_id": "kasuri_methi",
+      "qty": 1,
+      "unit": "tsp",
+      "type": "spice",
+      "as_written": "1 tsp kasuri methi (dried fenugreek leaves)"
+    }
+  ],
+  "steps": [
+    "To a bowl add 240g yogurt, 2 medium boiled potatoes, cubed (300g), 1 small onion, thinly sliced, 1 chopped green chilli, 2 tbsp finely chopped fresh coriander, 1 tsp amchur (dry mango powder), 1 tsp red chilli powder, ½ tsp sugar, ½ tsp salt.",
+    "Mix everything really well until the potatoes are nicely coated in the yogurt mixture.",
+    "To a small pan on high heat, add 1 tbsp mustard oil.",
+    "Once the oil is smoking hot, switch off the flame.",
+    "Add ½ tsp turmeric powder, 1 tsp kasuri methi (dried fenugreek leaves).",
+    "Give it a quick mix and immediately pour the hot tadka over the potato mixture.",
+    "Mix everything nicely, and garnish with coriander and chillies and you're Chukauni is ready to serve!"
+  ],
+  "assumptions": [
+    "Recipe by @AathiraSethumadhavan, made on Ralston D'Souza's channel; the recipe comes from his pinned comment.",
+    "Creator also states 8 g fibre for the entire dish.",
+    "Quick is our estimate (with the potatoes already boiled)."
+  ],
+  "missing": [],
+  "added_at": "2026-12-13",
+  "flags": [
+    {
+      "code": "macros_basis_unclear",
+      "note": "The creator's numbers are \"entire dish (servings not stated)\", and the caption doesn't say how many portions that is."
+    },
+    {
+      "code": "no_main_protein",
+      "note": "No protein source reaches 35 % of the protein (CONTEXT §4), so it has no main protein."
+    },
+    {
+      "code": "other",
+      "note": "Low protein: the creator states 15 g for the entire dish (yogurt and potato only). Keep, or archive as low protein?"
+    }
+  ]
+}

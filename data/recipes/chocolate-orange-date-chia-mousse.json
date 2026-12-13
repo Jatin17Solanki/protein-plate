@@ -1,0 +1,176 @@
+{
+  "id": "chocolate-orange-date-chia-mousse",
+  "title": "Chocolate Orange & Date Chia Mousse",
+  "source": {
+    "url": "https://www.youtube.com/shorts/GjE-dKnMtMI",
+    "platform": "youtube",
+    "creator": "Ralston D'Souza",
+    "creator_url": null,
+    "ref": "batches/instinct-B006.txt#5"
+  },
+  "status": "complete",
+  "meal_types": {
+    "values": [
+      "snack"
+    ],
+    "stated_by_user": [
+      "snack"
+    ]
+  },
+  "main_proteins": [],
+  "supporting_proteins": [
+    "greek_yogurt",
+    "whey_protein",
+    "chia_seeds"
+  ],
+  "tags": [
+    "dessert",
+    "global"
+  ],
+  "dish_group": null,
+  "variant_label": null,
+  "per_portion": {
+    "protein_g": 28,
+    "kcal": 430,
+    "carbs_g": 45,
+    "fat_g": 19,
+    "fibre_g": null,
+    "is_estimate": false
+  },
+  "stated_macros": {
+    "basis": "per jar (serves 3)",
+    "protein_g": 28,
+    "kcal": 430,
+    "carbs_g": 45,
+    "fat_g": 19
+  },
+  "protein_working": [],
+  "servings": 3,
+  "ingredients": [
+    {
+      "item": "orange, peeled",
+      "ingredient_id": "orange",
+      "qty": 0.5,
+      "unit": "piece",
+      "grams": 60,
+      "type": "produce",
+      "as_written": "½ an orange, peeled (60g)"
+    },
+    {
+      "item": "pitted Medjool dates",
+      "ingredient_id": "dates",
+      "qty": 3,
+      "unit": "piece",
+      "grams": 60,
+      "type": "produce",
+      "as_written": "3 pitted Medjool dates (60g)"
+    },
+    {
+      "item": "cocoa powder",
+      "ingredient_id": "cocoa_powder",
+      "qty": 30,
+      "unit": "g",
+      "type": "pantry",
+      "as_written": "30g cocoa powder"
+    },
+    {
+      "item": "Greek yogurt",
+      "ingredient_id": "greek_yogurt",
+      "qty": 400,
+      "unit": "g",
+      "type": "dairy",
+      "as_written": "400g Greek yogurt"
+    },
+    {
+      "item": "skimmed milk",
+      "ingredient_id": "milk_skimmed",
+      "qty": 60,
+      "unit": "ml",
+      "type": "dairy",
+      "as_written": "60ml skimmed milk (I used 180ml, but that made it a little too watery)"
+    },
+    {
+      "item": "chocolate protein powder",
+      "ingredient_id": "whey_protein",
+      "qty": 1,
+      "unit": null,
+      "grams": 30,
+      "type": "protein",
+      "as_written": "1 scoop chocolate protein powder"
+    },
+    {
+      "item": "vanilla extract",
+      "ingredient_id": "vanilla_extract",
+      "qty": 1,
+      "unit": "tsp",
+      "type": "pantry",
+      "as_written": "1 tsp vanilla extract"
+    },
+    {
+      "item": "orange zest",
+      "ingredient_id": "orange",
+      "qty": 10,
+      "unit": "g",
+      "type": "produce",
+      "as_written": "10g orange zest"
+    },
+    {
+      "item": "dark chocolate pieces",
+      "section": "per jar",
+      "ingredient_id": "dark_chocolate",
+      "qty": 10,
+      "unit": "g",
+      "grams": 30,
+      "type": "pantry",
+      "as_written": "10g dark chocolate pieces"
+    },
+    {
+      "item": "salt",
+      "section": "per jar",
+      "ingredient_id": "salt",
+      "qty": 1,
+      "unit": "pinch",
+      "type": "spice",
+      "as_written": "A pinch of salt"
+    },
+    {
+      "item": "orange zest",
+      "section": "per jar",
+      "ingredient_id": "orange",
+      "qty": null,
+      "unit": null,
+      "type": "produce",
+      "as_written": "A little more orange zest"
+    },
+    {
+      "item": "chia seeds",
+      "section": "per jar",
+      "ingredient_id": "chia_seeds",
+      "qty": 20,
+      "unit": "g",
+      "grams": 60,
+      "type": "pantry",
+      "as_written": "20g chia seeds"
+    }
+  ],
+  "steps": [
+    "To a blender, add ½ an orange, peeled (60g), 3 pitted Medjool dates (60g), 30g cocoa powder, 400g Greek yogurt, 60ml skimmed milk (I used 180ml, but that made it a little too watery), 1 scoop chocolate protein powder, 1 tsp vanilla extract, 10g orange zest.",
+    "Blend until smooth and divide the mixture into 3 jars.",
+    "To each jar, add 10g dark chocolate pieces, a pinch of salt, a little more orange zest, 20g chia seeds.",
+    "Give it all a good mix, cover and refrigerate for at least 3 hours.",
+    "Once they’ve set in the fridge, you’ll have a nice, thick and creamy chia mousse. Add your favourite toppings and it’s ready to dig in!"
+  ],
+  "assumptions": [
+    "The recipe comes from the creator's pinned comment.",
+    "The dark chocolate, salt, orange zest and chia seeds are per jar (3 jars).",
+    "Creator also states 15 g fibre per jar."
+  ],
+  "missing": [],
+  "added_at": "2026-12-13",
+  "flags": [
+    {
+      "code": "no_main_protein",
+      "note": "No protein source reaches 35 % of the protein (CONTEXT §4), so it has no main protein."
+    }
+  ]
+}

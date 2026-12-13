@@ -1,0 +1,174 @@
+{
+  "id": "bang-bang-paneer",
+  "title": "Bang Bang Paneer",
+  "source": {
+    "url": "https://www.youtube.com/shorts/SllWZraSmgI",
+    "platform": "youtube",
+    "creator": "feastlyfit",
+    "creator_url": "https://www.instagram.com/feastlyfit/",
+    "ref": "batches/instinct-B006.txt#8"
+  },
+  "status": "complete",
+  "meal_types": {
+    "values": [
+      "snack"
+    ],
+    "stated_by_user": [
+      "snack"
+    ]
+  },
+  "main_proteins": [
+    "paneer"
+  ],
+  "supporting_proteins": [],
+  "tags": [
+    "kebab_tikki_cutlet",
+    "global",
+    "air_fryer_required"
+  ],
+  "dish_group": null,
+  "variant_label": null,
+  "per_portion": {
+    "protein_g": 27,
+    "kcal": 320,
+    "carbs_g": 20,
+    "fat_g": 14,
+    "fibre_g": null,
+    "is_estimate": false
+  },
+  "stated_macros": {
+    "basis": "per serving (servings not stated)",
+    "protein_g": 27,
+    "kcal": 320,
+    "carbs_g": 20,
+    "fat_g": 14
+  },
+  "protein_working": [],
+  "servings": null,
+  "ingredients": [
+    {
+      "item": "high-protein paneer (Milky Mist), cubed",
+      "section": "paneer",
+      "ingredient_id": "paneer_low_fat",
+      "qty": 200,
+      "unit": "g",
+      "type": "protein",
+      "as_written": "200 g Milky Mist High Protein Paneer, cut into cubes"
+    },
+    {
+      "item": "oat flour",
+      "section": "paneer",
+      "ingredient_id": "oat_flour",
+      "qty": 3,
+      "unit": "tbsp",
+      "type": "grain",
+      "as_written": "3 tbsp oats flour"
+    },
+    {
+      "item": "red chilli powder",
+      "section": "paneer",
+      "ingredient_id": "red_chilli_powder",
+      "qty": 0.5,
+      "unit": "tsp",
+      "type": "spice",
+      "as_written": "½ tsp red chilli powder"
+    },
+    {
+      "item": "salt",
+      "section": "paneer",
+      "ingredient_id": "salt",
+      "qty": null,
+      "unit": "to_taste",
+      "type": "spice",
+      "as_written": "Salt to taste"
+    },
+    {
+      "item": "water (for the slurry)",
+      "section": "paneer",
+      "ingredient_id": "water",
+      "qty": 4,
+      "unit": "tbsp",
+      "type": "pantry",
+      "as_written": "4–5 tbsp water (to make slurry)"
+    },
+    {
+      "item": "brown bread crumbs",
+      "section": "paneer",
+      "ingredient_id": "bread",
+      "qty": 0.5,
+      "unit": "cup",
+      "type": "grain",
+      "as_written": "½ cup brown bread crumbs"
+    },
+    {
+      "item": "yogurt or hung curd",
+      "section": "bang bang sauce",
+      "ingredient_id": "yogurt",
+      "qty": 0.5,
+      "unit": "cup",
+      "type": "dairy",
+      "as_written": "½ cup yogurt or hung curd"
+    },
+    {
+      "item": "chilli oil",
+      "section": "bang bang sauce",
+      "ingredient_id": "chilli_oil",
+      "qty": 1,
+      "unit": "tsp",
+      "type": "sauce",
+      "as_written": "1 tsp chilli oil"
+    },
+    {
+      "item": "honey",
+      "section": "bang bang sauce",
+      "ingredient_id": "honey",
+      "qty": 0.5,
+      "unit": "tsp",
+      "type": "pantry",
+      "as_written": "½ tsp honey"
+    },
+    {
+      "item": "salt",
+      "section": "bang bang sauce",
+      "ingredient_id": "salt",
+      "qty": 0.25,
+      "unit": "tsp",
+      "type": "spice",
+      "as_written": "¼ tsp salt"
+    },
+    {
+      "item": "red chilli powder",
+      "section": "bang bang sauce",
+      "ingredient_id": "red_chilli_powder",
+      "qty": 0.5,
+      "unit": "tsp",
+      "type": "spice",
+      "as_written": "½ tsp red chilli powder"
+    },
+    {
+      "item": "spring onions, finely chopped",
+      "section": "garnish",
+      "ingredient_id": "spring_onion",
+      "qty": null,
+      "unit": null,
+      "type": "produce",
+      "as_written": "Spring onions, finely chopped"
+    }
+  ],
+  "steps": [
+    "In a bowl, mix oats flour, red chilli powder, salt and water to make a smooth slurry.",
+    "Dip paneer cubes into the slurry.",
+    "Coat evenly with brown bread crumbs.",
+    "Air fry at 180°C for 18 minutes or until golden and crispy.",
+    "In another bowl, mix yogurt or hung curd, chilli oil, honey, salt and red chilli powder until smooth.",
+    "Drizzle the bang bang sauce over the crispy paneer.",
+    "Garnish with spring onions and serve immediately."
+  ],
+  "assumptions": [
+    "The recipe comes from the creator's pinned comment (the video description is empty).",
+    "The creator's macros are marked approximate."
+  ],
+  "missing": [],
+  "added_at": "2026-12-13",
+  "flags": []
+}

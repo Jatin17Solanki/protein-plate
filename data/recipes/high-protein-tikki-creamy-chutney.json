@@ -1,0 +1,273 @@
+{
+  "id": "high-protein-tikki-creamy-chutney",
+  "title": "High-Protein Tikki with Creamy Chutney",
+  "source": {
+    "url": "https://www.youtube.com/shorts/U4cid6AVYNM",
+    "platform": "youtube",
+    "creator": "Harsh Katkade Fitness",
+    "creator_url": null,
+    "ref": "batches/instinct-B006.txt#13"
+  },
+  "status": "complete",
+  "meal_types": {
+    "values": [
+      "breakfast",
+      "snack"
+    ],
+    "stated_by_user": [
+      "breakfast",
+      "snack"
+    ]
+  },
+  "main_proteins": [],
+  "supporting_proteins": [
+    "soya_chunks",
+    "paneer_low_fat",
+    "moong_green",
+    "kala_chana"
+  ],
+  "tags": [
+    "kebab_tikki_cutlet",
+    "air_fryer_optional"
+  ],
+  "dish_group": null,
+  "variant_label": null,
+  "per_portion": {
+    "protein_g": null,
+    "kcal": null,
+    "carbs_g": null,
+    "fat_g": null,
+    "fibre_g": null,
+    "is_estimate": false
+  },
+  "stated_macros": {
+    "basis": "whole recipe (servings not stated)",
+    "protein_g": 36,
+    "kcal": 438,
+    "carbs_g": 56,
+    "fat_g": 10
+  },
+  "protein_working": [],
+  "servings": null,
+  "ingredients": [
+    {
+      "item": "green moong",
+      "section": "tikki",
+      "ingredient_id": "moong_green",
+      "qty": 20,
+      "unit": "g",
+      "type": "protein",
+      "as_written": "Green Moong – 20g"
+    },
+    {
+      "item": "black chana",
+      "section": "tikki",
+      "ingredient_id": "kala_chana",
+      "qty": 20,
+      "unit": "g",
+      "type": "protein",
+      "as_written": "Black Chana – 20g"
+    },
+    {
+      "item": "soya chunks",
+      "section": "tikki",
+      "ingredient_id": "soya_chunks",
+      "qty": 20,
+      "unit": "g",
+      "type": "protein",
+      "as_written": "Soya Chunks – 20g"
+    },
+    {
+      "item": "low-fat paneer",
+      "section": "tikki",
+      "ingredient_id": "paneer_low_fat",
+      "qty": 40,
+      "unit": "g",
+      "type": "protein",
+      "as_written": "Low-Fat Paneer – 40g"
+    },
+    {
+      "item": "besan",
+      "section": "tikki",
+      "ingredient_id": "besan",
+      "qty": 15,
+      "unit": "g",
+      "type": "protein",
+      "as_written": "Besan – 15g"
+    },
+    {
+      "item": "carrot",
+      "section": "tikki",
+      "ingredient_id": "carrot",
+      "qty": 30,
+      "unit": "g",
+      "type": "produce",
+      "as_written": "Carrot – 30g"
+    },
+    {
+      "item": "beetroot",
+      "section": "tikki",
+      "ingredient_id": "beetroot",
+      "qty": 40,
+      "unit": "g",
+      "type": "produce",
+      "as_written": "Beetroot – 40g"
+    },
+    {
+      "item": "onion",
+      "section": "tikki",
+      "ingredient_id": "onion",
+      "qty": 20,
+      "unit": "g",
+      "type": "produce",
+      "as_written": "Onion – 20g"
+    },
+    {
+      "item": "ginger",
+      "section": "tikki",
+      "ingredient_id": "ginger",
+      "qty": null,
+      "unit": null,
+      "type": "produce",
+      "as_written": "Ginger – As required"
+    },
+    {
+      "item": "garlic",
+      "section": "tikki",
+      "ingredient_id": "garlic",
+      "qty": null,
+      "unit": null,
+      "type": "produce",
+      "as_written": "Garlic – As required"
+    },
+    {
+      "item": "green chilli",
+      "section": "tikki",
+      "ingredient_id": "green_chilli",
+      "qty": null,
+      "unit": null,
+      "type": "produce",
+      "as_written": "Green Chilli – As required"
+    },
+    {
+      "item": "fresh coriander",
+      "section": "tikki",
+      "ingredient_id": "coriander_leaves",
+      "qty": null,
+      "unit": null,
+      "type": "produce",
+      "as_written": "Fresh Coriander – As required"
+    },
+    {
+      "item": "cumin seeds",
+      "section": "tikki",
+      "ingredient_id": "cumin_seeds",
+      "qty": null,
+      "unit": null,
+      "type": "spice",
+      "as_written": "Cumin – As required"
+    },
+    {
+      "item": "salt",
+      "section": "tikki",
+      "ingredient_id": "salt",
+      "qty": null,
+      "unit": "to_taste",
+      "type": "spice",
+      "as_written": "Salt – As per taste"
+    },
+    {
+      "item": "olive oil",
+      "section": "tikki",
+      "ingredient_id": "olive_oil",
+      "qty": 3,
+      "unit": "g",
+      "type": "pantry",
+      "as_written": "Olive Oil – 3g"
+    },
+    {
+      "item": "low-fat curd",
+      "section": "creamy protein chutney",
+      "ingredient_id": "curd",
+      "qty": 30,
+      "unit": "g",
+      "type": "dairy",
+      "as_written": "Low-Fat Curd – 30g"
+    },
+    {
+      "item": "paneer",
+      "section": "creamy protein chutney",
+      "ingredient_id": "paneer",
+      "qty": null,
+      "unit": null,
+      "type": "protein",
+      "as_written": "Paneer – As required"
+    },
+    {
+      "item": "beetroot",
+      "section": "creamy protein chutney",
+      "ingredient_id": "beetroot",
+      "qty": null,
+      "unit": null,
+      "type": "produce",
+      "as_written": "Beetroot – A little"
+    },
+    {
+      "item": "fresh coriander",
+      "section": "creamy protein chutney",
+      "ingredient_id": "coriander_leaves",
+      "qty": null,
+      "unit": null,
+      "type": "produce",
+      "as_written": "Fresh Coriander – As required"
+    },
+    {
+      "item": "mint leaves",
+      "section": "creamy protein chutney",
+      "ingredient_id": "mint",
+      "qty": null,
+      "unit": null,
+      "type": "produce",
+      "as_written": "Mint Leaves – As required"
+    },
+    {
+      "item": "salt",
+      "section": "creamy protein chutney",
+      "ingredient_id": "salt",
+      "qty": null,
+      "unit": "to_taste",
+      "type": "spice",
+      "as_written": "Salt – As per taste"
+    }
+  ],
+  "steps": [
+    "Soak green moong and black chana overnight in water.",
+    "The next morning, boil the soya chunks in hot water and squeeze out the excess water.",
+    "Add soaked green moong, black chana, boiled soya chunks, paneer, ginger, garlic, green chilli and cumin to a mixer jar. Grind everything into a coarse mixture.",
+    "Transfer the mixture to a bowl. Add grated carrot, beetroot, finely chopped onion, fresh coriander, salt and besan.",
+    "Mix everything well and shape into small tikkis.",
+    "Heat a pan, grease it with a little olive oil and shallow-fry the tikkis on both sides until golden brown. You can also prepare them in an air fryer.",
+    "Add curd, paneer, a little beetroot and salt to a mixer jar.",
+    "Add fresh coriander and mint leaves.",
+    "Blend everything until smooth and creamy.",
+    "Your healthy and creamy protein chutney is ready!",
+    "Serve it with your freshly prepared high-protein tikkis and enjoy!"
+  ],
+  "assumptions": [
+    "'Cumin' read as cumin seeds.",
+    "Creator also states 13 g fibre.",
+    "The caption gives no air-fryer time or temperature."
+  ],
+  "missing": [],
+  "added_at": "2026-12-13",
+  "flags": [
+    {
+      "code": "macros_basis_unclear",
+      "note": "The creator's numbers are \"whole recipe (servings not stated)\", and the caption doesn't say how many portions that is."
+    },
+    {
+      "code": "no_main_protein",
+      "note": "No protein source reaches 35 % of the protein (CONTEXT §4), so it has no main protein."
+    }
+  ]
+}
